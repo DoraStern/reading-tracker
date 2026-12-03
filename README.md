@@ -2,16 +2,16 @@
 
 A local-first reading tracker for Android and iOS, built with Expo and React Native. Search for books, shelve them, log when you started and finished them, and see your reading habits over the year. Your library lives in an on-device SQLite database, so there is no account and no sync server.
 
-<!-- TODO: add a hero screenshot or short demo GIF here -->
 <p align="center">
-  <img src="docs/screenshots/library.png" alt="Reading Tracker library screen" width="260" />
+  <img src="docs/screenshots/library.jpeg" alt="Reading Tracker library screen" width="260" />
 </p>
 
 ## Features
 
 - **Library with shelves.** Built-in shelves for *All*, *To read*, *Reading* and *Read*, plus your own custom shelves. Each shelf shows a count and the covers of your three most recent books.
 - **Book search.** Look up books by title or author. Results include covers and ratings, and you can preview a book before adding it.
-- **Rich book details.** Cover, authors, description, genres, page count, ISBN, series and position, average rating and first-published date. Tap an author or series to browse their other books.
+- **Sortable shelves.** Shelf pages list covers, ratings, publish dates, page counts and your start and finish dates, with a sort selector (for example by average rating).
+- **Rich book details.** Status buttons (*Want to read*, *Currently reading*, *Read*), cover, authors, description, genre chips, page count, ISBN, series and position, average rating and first-published date. A "More by this author" row (and series pages) lets you browse related books.
 - **Personal tracking.** Your own star rating, free-text notes, shelf membership, and reading dates (start and finish, with support for re-reads).
 - **Stats.** Pick a year and see books finished, pages read and reading days. There is a calendar view (month and week), a books-finished-per-month chart and a genre breakdown. Tap a day to see what you were reading.
 - **Backup and restore.** Export your whole library as a JSON file and import it again later. The importer also understands Goodreads-style exports, including shelves and read dates.
@@ -19,22 +19,20 @@ A local-first reading tracker for Android and iOS, built with Expo and React Nat
 
 ## Screenshots
 
-<!--
-  Screenshots go in docs/screenshots/. Drop the PNGs in with the file names
-  below and they will show up automatically. Suggested size: ~1080x2340 (portrait).
--->
-
-| Library | Search | Book details |
+| Library | Shelf | Search |
 | :---: | :---: | :---: |
-| ![Library](docs/screenshots/library.png) | ![Search](docs/screenshots/search.png) | ![Book details](docs/screenshots/book-details.png) |
-| *Shelves with cover previews* | *Search by title or author* | *Rating, shelves, dates and notes* |
+| <img src="docs/screenshots/library.jpeg" width="240" /> | <img src="docs/screenshots/shelf.jpeg" width="240" /> | <img src="docs/screenshots/search.jpeg" width="240" /> |
+| *Shelves with cover previews* | *Sortable shelf with ratings and dates* | *Search by title or author* |
 
-| Shelf | Stats | Settings |
+| Book details | Genres, shelves, dates | More by this author |
 | :---: | :---: | :---: |
-| ![Shelf](docs/screenshots/shelf.png) | ![Stats](docs/screenshots/stats.png) | ![Settings](docs/screenshots/settings.png) |
-| *Books on a shelf* | *Calendar, monthly chart and genres* | *Backup, import and metadata refresh* |
+| <img src="docs/screenshots/bookdetails.jpeg" width="240" /> | <img src="docs/screenshots/bookdetails2.jpeg" width="240" /> | <img src="docs/screenshots/bookdetails3.jpeg" width="240" /> |
+| *Status, rating and description* | *Genres, custom shelves, reading dates* | *Notes and other books by the author* |
 
-> Screenshots are not included yet. Capture each screen on a device or emulator and save it under `docs/screenshots/` with the file names above.
+| Stats | Reading calendar | Settings |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/stats.jpeg" width="240" /> | <img src="docs/screenshots/stats2.jpeg" width="240" /> | <img src="docs/screenshots/settings.jpeg" width="240" /> |
+| *Yearly summary* | *Which book you read on which day* | *Backup, import and metadata refresh* |
 
 ## Tech stack
 
